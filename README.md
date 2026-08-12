@@ -9,6 +9,7 @@
 | [git-workflow](skills/git-workflow/SKILL.md) | 版本控制規則:分支命名、Conventional Commits、SemVer、.gitignore、合併規範 |
 | [project-docs](skills/project-docs/SKILL.md) | 文件規則:README、CHANGELOG、CLAUDE.md、ADR 的標準結構 |
 | [project-kickoff](skills/project-kickoff/SKILL.md) | 新案件啟動流程:初始化版控、建立必備文件、首次 commit |
+| [spec-first](skills/spec-first/SKILL.md) | 規格先行流程:新工作先寫 spec、經討論確認後才實作 |
 
 ## 安裝方式
 

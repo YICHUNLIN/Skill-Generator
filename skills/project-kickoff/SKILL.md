@@ -13,6 +13,7 @@ description: 新案件/新專案的標準啟動流程 — 初始化 git、建立
 
 - **git-workflow**:分支、commit、版本號規則
 - **project-docs**:README、CHANGELOG、CLAUDE.md 的標準結構
+- **spec-first**:規格先行流程 — 專案啟動完成後的每一項開發工作,都要先寫 spec 經討論確認才實作
 
 ## 步驟 1:確認專案基本資訊
 
@@ -62,7 +63,7 @@ git commit -m "chore: 初始化專案架構"
 
 1. 建立了哪些檔案與結構
 2. 做了哪些假設(技術棧、版本、命名)
-3. 建議的下一步
+3. 建議的下一步 — 並提醒:接下來的第一項開發工作,依 spec-first 流程先寫 spec 討論
 
 ## 檢查清單
 
